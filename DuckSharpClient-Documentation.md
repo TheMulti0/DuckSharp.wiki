@@ -1,4 +1,4 @@
-# [DuckSharpClient](https://github.com/TheMulti0/DuckSharp/blob/master/DuckSharp/DuckSharpClient.cs)
+## [DuckSharpClient](https://github.com/TheMulti0/DuckSharp/blob/master/DuckSharp/DuckSharpClient.cs)
 In this page we are going to go through the public methods of [DuckSharpClient](https://github.com/TheMulti0/DuckSharp/blob/master/DuckSharp/DuckSharpClient.cs). <br />
 
 
