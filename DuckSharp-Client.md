@@ -1,5 +1,5 @@
-# DuckSharp Client
-In this page we are going to go through the public methods of [DuckSharpClient](https://github.com/TheMulti0/DuckSharp/wiki/Getting-Started). <br />
+# [DuckSharp Client](https://github.com/TheMulti0/DuckSharp/blob/master/DuckSharp/DuckSharpClient.cs)
+In this page we are going to go through the public methods of [DuckSharpClient](https://github.com/TheMulti0/DuckSharp/blob/master/DuckSharp/DuckSharpClient.cs). <br />
 
 
 ### [Constructor](https://github.com/TheMulti0/DuckSharp/blob/ac31fc5981692677cc642cc6db7735a3abbb1d41/DuckSharp/DuckSharpClient.cs#L32)
@@ -11,7 +11,7 @@ The constructor of the client has 3 optional parameters:
 ### [Dispose](https://github.com/TheMulti0/DuckSharp/blob/ac31fc5981692677cc642cc6db7735a3abbb1d41/DuckSharp/DuckSharpClient.cs#L42)
 The client implements the interface [`IDisposable`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable), meaning it can be disposed (and used in `using` statements).
 
-### GetInstantAnswerAsync
+### [GetInstantAnswerAsync](https://github.com/TheMulti0/DuckSharp/blob/ac31fc5981692677cc642cc6db7735a3abbb1d41/DuckSharp/DuckSharpClient.cs#L51)
 The method `GetInstantAnswerAsync` requires a parameter:
  - `query` - This is the string value that will be searched and `InstantAnswer` will be found with.
 However it does have another optional parameter:
