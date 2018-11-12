@@ -8,6 +8,8 @@ The constructor of the client has 3 optional parameters:
   - `string applicationName: 'DuckSharp'` - [The application name that will refer to the API](https://duck.co/help/privacy/t) (it is set to `'DuckSharp'` by default). <br />
   - `bool allowHtml: true` - The boolean that indicates whether the response will include HTML in text, for example; bold and italics (it is set to `true` by default). <br />
   - `bool allowDisambiguation: true` - The boolean that indicates whether the response will include [disambiguation answer](https://duckduckgo.com/?q=apple&ia=meanings) results. It is set to `true` by default.
+  - [`HttpClient`](https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx) `client: null` - Used for using a custom HttpClient.
+  - `bool disposeClient: true` - The boolean that indicates whether disposing the DuckSharpClient will dispose the HttpClient (`true` by default).
 
 ### [Dispose](https://github.com/TheMulti0/DuckSharp/blob/ac31fc5981692677cc642cc6db7735a3abbb1d41/DuckSharp/DuckSharpClient.cs#L42)
 
